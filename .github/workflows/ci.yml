@@ -15,7 +15,7 @@ jobs:
           distribution: temurin
           java-version: "11"
           cache: gradle
-      - uses: android-actions/setup-android@v3
+      # ubuntu-latest ships the Android SDK (ANDROID_HOME) with licenses accepted.
       - name: Unit tests and debug APK
         run: ./gradlew --no-daemon testDebugUnitTest assembleDebug
       - uses: actions/upload-artifact@v4
